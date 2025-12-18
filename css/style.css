@@ -1,0 +1,419 @@
+:root {
+    --primary: #62c2ee;
+    --secondary: #74d5ed;
+    --dark: #1f2937;
+    --text: #4b5563;
+    --light-bg: #f8fafc;
+    --radius: 14px;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: var(--text);
+    background-color: #ffffff;
+}
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Header */
+.header-logo-img {
+    width: 230px;
+    height: 60px;
+}
+
+
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 999;
+}
+
+.nav-link {
+    font-weight: 500;
+    color: #374151 !important;
+    padding-bottom: 6px;
+}
+
+.nav-link.active {
+    color: var(--primary) !important;
+    border-bottom: 2px solid var(--primary);
+}
+
+
+
+.nav-link:hover {
+    color: #0d6efd !important;
+}
+
+/* Footer */
+
+.footer {
+    background-color: #74d5ed;
+    color: #fff;
+    height: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin-top: 40px;
+}
+
+.footer p {
+    margin: 0 !important;
+    padding: 0;
+}
+
+
+/* Hero Section */
+.hero-section {
+    position: relative;
+    width: 100%;
+    height: 500px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-home {
+    background-image: url("../img/home.png");
+}
+
+.hero-students {
+    background-image: url("../img/students.png");
+}
+
+.hero-industry {
+    background-image: url("../img/indusry-img.png");
+}
+
+.hero-about {
+    background-image: url("../img/about-img.png");
+}
+
+.hero-section .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.45);
+}
+
+.hero-text {
+    position: relative;
+    z-index: 10;
+    color: white;
+}
+
+.hero-text h1 {
+    font-size: 3rem;
+    font-weight: 700;
+}
+
+.hero-text h3 {
+    font-size: 1.2rem;
+    margin-top: 15px;
+    line-height: 1.6;
+}
+
+.section {
+    padding: 70px 0;
+}
+
+.gray {
+    background-color: var(--light-bg);
+}
+
+
+body, html {
+    overflow-x: hidden !important;
+}
+
+/* ================================
+   INFO SECTION
+================================ */
+.info-section {
+    background-color: #fff;
+    padding: 60px 0;
+}
+
+.info-title {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #62c2ee;
+}
+
+.info-box {
+    background-color: #fff;
+    width: 100%;
+    height: 100%;
+    padding: 25px 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-align: center;
+}
+
+.info-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.18);
+}
+
+.info-box p {
+    font-size: 1rem;
+    color: #666;
+    margin-top: 10px;
+    line-height: 1.5;
+}
+
+/* ================================
+   CTA BUTTON (FINAL VERSION)
+================================ */
+.info-cta {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+
+    padding: 12px 24px;
+    border-radius: 30px;
+
+    background: linear-gradient(135deg, #74d5ed, #62c2ee);
+    color: #fff;
+    font-size: 1.05rem;
+    font-weight: 600;
+    text-decoration: none;
+
+    box-shadow: 0 6px 16px rgba(98, 194, 238, 0.4);
+    overflow: hidden;
+
+    transition:
+        padding 0.3s ease,
+        box-shadow 0.3s ease,
+        transform 0.3s ease;
+}
+
+/* Icon */
+.info-cta i {
+    font-size: 1.1rem;
+}
+
+/* Hover lift */
+.info-cta:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(98, 194, 238, 0.6);
+    padding-right: 44px; /* extend only on hover */
+    color: #fff;
+}
+
+/* Arrow (hidden initially) */
+.info-cta::after {
+    content: "➜";
+    position: absolute;
+    right: 18px;
+
+    font-size: 1.2rem;
+    font-weight: 700;
+
+    opacity: 0;
+    transform: translateX(-6px);
+
+    transition:
+        opacity 0.3s ease,
+        transform 0.3s ease;
+}
+
+/* Arrow appears on hover */
+.info-cta:hover::after {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+
+/* Students */
+/* list spacing */
+.students li {
+    margin-bottom: 16px;
+    line-height: 1.7;
+    position: relative;
+}
+
+/* icon color */
+.students li .fa-li i {
+    color: var(--primary) !important;
+    font-size: 1rem;
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+/* hover animation */
+.students li:hover .fa-li i {
+    transform: translateX(4px);
+    color: var(--secondary);
+}
+
+/* alignment fix */
+.students {
+    padding-left: 1.8em;
+}
+
+.students .fa-li {
+    left: -1.8em;
+}
+
+
+
+/* =========================
+   ABOUT THE PROGRAM SECTION
+========================= */
+
+.section.gray {
+    background: linear-gradient(180deg, #f8fafc, #eef6fb);
+    padding: 80px 20px;
+}
+
+.section.gray .info-title {
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: #62c2ee;
+    margin-bottom: 30px;
+    position: relative;
+}
+
+/* underline accent */
+.section.gray .info-title::after {
+    content: "";
+    display: block;
+    width: 70px;
+    height: 4px;
+    /* background: linear-gradient(135deg, #74d5ed, #62c2ee); */
+    margin: 14px auto 0;
+    border-radius: 10px;
+}
+
+/* content card */
+#program .col-lg-8 {
+    background: #ffffff;
+    padding: 45px 40px;
+    border-radius: 18px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+}
+
+/* paragraph styling */
+#program p {
+    font-size: 1.05rem;
+    color: #4b5563;
+    line-height: 1.8;
+    margin-bottom: 18px;
+}
+
+/* subtle animation */
+#program {
+    animation: fadeUp 0.8s ease both;
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* Industry Logos - Clean & Professional */
+.Industrylogo {
+    width: 100%;
+    max-width: 220px;
+    height: 120px;
+    object-fit: contain;
+    padding: 15px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+    transition: all 0.3s ease;
+}
+
+/* Hover Effect */
+.Industrylogo:hover {
+    transform: translateY(-6px) scale(1.05);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* Center logos nicely */
+#industry .col-lg-4,
+#industry .col-md-6 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.Industrylogo {
+    filter: hue-rotate(90deg);
+
+}
+
+.Industrylogo:hover {
+    filter: grayscale(0%) brightness(120%) saturate(150%);
+
+}
+
+
+/* About */
+
+.info-section-about {
+    background-color: #fff;
+    padding: 60px 0;
+}
+
+.info-title-about {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #62c2ee;
+}
+
+.info-box-about {
+    background-color: #fff;
+    width: 100%;
+    height: 100%;
+    padding: 25px 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+    transition: 0.3s;
+}
+
+
+.info-box-about:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.18);
+}
+
+.info-box-about p {
+    font-size: 1rem;
+    color: #666;
+    margin-top: 10px;
+    line-height: 1.5;
+}
+
+#staff img {
+    border-radius: 100%;
+}
+
+.contact {
+    background: var(--light-bg);
+    padding: 20px 20px;
+}
+
+.contact ul li {
+    margin-bottom: 12px;
+    font-size: 1.05rem;
+}
